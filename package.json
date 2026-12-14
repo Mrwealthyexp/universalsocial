@@ -4,6 +4,6 @@
   "private": true,
   "description": "Scaffold for the Universal Social DApp repository.",
   "scripts": {
-    "check": "echo 'No checks configured yet'"
+    "check": "node --test editor.test.cjs"
   }
 }

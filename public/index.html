@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Universal Social · Draft studio</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f4ec;color:#142d2b;font:1rem/1.55 system-ui;margin:0}
+main{width:min(90%,45rem);margin:8vh auto}h1{font:normal clamp(3rem,8vw,5rem)/1 Georgia;margin:.4em 0}
+strong{letter-spacing:.16em;color:#126256}textarea,select,button{border:1px solid #94aaa5;border-radius:.6rem;font:inherit;padding:.8rem}
+textarea{resize:vertical;width:100%;margin-top:.5rem}button{background:#124b41;color:white;cursor:pointer}
+footer{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}output{margin-right:auto}label{display:block;margin-top:1.3rem}
+</style>
+<main>
+<strong>UNIVERSAL SOCIAL</strong>
+<h1>Draft studio</h1>
+<p>Write a post, then copy it or save a text file. Nothing is published or saved automatically.</p>
+<label for="channel">Channel</label>
+<select id="channel"><option>LinkedIn</option><option>X</option><option>Farcaster</option><option>Lens</option></select>
+<label for="post">Post text</label>
+<textarea id="post" rows="8" placeholder="What would you like to share?"></textarea>
+<footer><output id="count" for="post">0 characters</output><button id="copy">Copy text</button><button id="save">Save draft</button></footer>
+<p role="status" id="message"></p>
+</main>
+<script src="editor.js"></script>
+</html>
